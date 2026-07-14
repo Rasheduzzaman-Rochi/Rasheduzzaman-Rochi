@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rasheduzzaman-rochi" alt="rasheduzzaman-rochi" /></a> </p>
 
-- 🔭 I’m currently working on **improving my skills in Java, Spring Boot, and NumPy**
+- 🔭 I’m currently working on **improving my skills in Java, Spring Boot and NumPy**
 
 - 🌱 I’m currently learning **Spring Boot and NumPy.**
 
