@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Rasheduzzaman Rochi</h1>
-<h3 align="center">Passionate About Creating Innovative Mobile Apps with Flutter and Dart</h3>
+<h3 align="center">Passionate About Creating Innovative Mobile, Web & AI-Powered Applications</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rasheduzzaman-rochi&label=Profile%20views&color=0e75b6&style=flat" alt="rasheduzzaman-rochi" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rasheduzzaman-rochi" alt="rasheduzzaman-rochi" /></a> </p>
 
-- 🔭 I’m currently working on **Flutter Apps**
+- 🔭 I’m currently working on **improving my skills in Java, Spring Boot, and NumPy**
 
-- 🌱 I’m currently learning **Flutter, App development**
+- 🌱 I’m currently learning **Spring Boot and NumPy.**
 
 - 📫 How to reach me **rasheduzzaman2003@gmail.com, https://www.linkedin.com/in/rasheduzzaman-rochi-09367219a/**
 
